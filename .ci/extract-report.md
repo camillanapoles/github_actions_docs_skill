@@ -2,20 +2,20 @@
 
 - **Fonte:** `api`  
 - **Idioma:** `pt`  
-- **Executado em:** 2026-11-23T14:39:04+00:00  
-- **Páginas OK:** 251  
+- **Executado em:** 2026-11-30T15:27:32+00:00  
+- **Páginas OK:** 252  
 - **Falhas:** 0  
 - **Com avisos:** 22  
 - **Score de qualidade (0 = impecável):** 97 em 9 página(s)  
-- **Links internos íntegros:** 1755 (revertidos para URL absoluta: 7)  
-- **Bytes totais:** 2,541,143  
-- **Headings totais:** 2,758  
+- **Links internos íntegros:** 1764 (revertidos para URL absoluta: 7)  
+- **Bytes totais:** 2,555,707  
+- **Headings totais:** 2,772  
 - **Blocos de código:** 1,130  
-- **Tabelas:** 130  
+- **Tabelas:** 131  
 
 ## Seletor de conteúdo principal
 
-- `api:/api/article`: 251 página(s)
+- `api:/api/article`: 252 página(s)
 
 ## Páginas com aviso
 
@@ -48,7 +48,7 @@
 
 | Página | Título | H | Code | Tabelas | Bytes |
 | --- | --- | --- | --- | --- | --- |
-| `actions/index.md` | Documentação do GitHub Actions | 5 | 0 | 0 | 50,775 |
+| `actions/index.md` | Documentação do GitHub Actions | 5 | 0 | 0 | 51,027 |
 | `actions/get-started.md` | Introdução ao GitHub Actions | 2 | 0 | 0 | 1,328 |
 | `actions/get-started/quickstart.md` | Guia Rápido do GitHub Actions | 7 | 0 | 0 | 11,584 |
 | `actions/get-started/understand-github-actions.md` | Noções básicas sobre GitHub Actions | 9 | 0 | 0 | 9,744 |

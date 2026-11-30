@@ -6,7 +6,7 @@ documentType: product
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions
-captured: '2026-11-23'
+captured: '2026-11-30'
 section: Actions
 ---
 
@@ -42,7 +42,7 @@ _Automatize, personalize e execute seus fluxos de trabalho de desenvolvimento de
 
 * [Migrar para o GitHub Actions](tutorials/migrate-to-github-actions.md)
 
-  Aprenda como fazer a migração dos seus fluxos de trabalho de CI/CD existentes para GitHub Actions.
+  Saiba como migrar seus fluxos de trabalho de CI/CD existentes para GitHub Actions.
 
 * [Reutilizar fluxos de trabalho](how-tos/reuse-automations/reuse-workflows.md)
 
@@ -826,6 +826,10 @@ _Automatize, personalize e execute seus fluxos de trabalho de desenvolvimento de
 * [Criando contêineres de serviço Redis](tutorials/use-containerized-services/create-redis-service-containers.md)
 
   Você pode usar os contêineres de serviço para criar um cliente Redis no seu fluxo de trabalho. Este guia mostra exemplos de criação de serviço Redis para trabalhos executados em contêineres ou diretamente na máquina executora.
+
+* [Migrando sua empresa para GitHub Actions](tutorials/migrate-to-github-actions/migrate-an-enterprise.md)
+
+  Planeje e execute uma migração assistida por IA do sistema de CI/CD existente para GitHub Actions, movendo repositórios em ondas sem interromper a entrega.
 
 * [Automatizando a migração com o importador de GitHub Actions](tutorials/migrate-to-github-actions/automated-migrations/use-github-actions-importer.md)
 

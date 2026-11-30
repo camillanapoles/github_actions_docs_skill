@@ -1,20 +1,24 @@
 ---
 title: Migrar para o GitHub Actions
-description: Aprenda como fazer a migração dos seus fluxos de trabalho de CI/CD existentes para GitHub Actions.
+description: Saiba como migrar seus fluxos de trabalho de CI/CD existentes para GitHub Actions.
 product: GitHub Actions
 documentType: subcategory
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/tutorials/migrate-to-github-actions
-captured: '2026-11-23'
+captured: '2026-11-30'
 section: Tutorials
 ---
 
 # Migrar para o GitHub Actions
 
-_Aprenda como fazer a migração dos seus fluxos de trabalho de CI/CD existentes para GitHub Actions._
+_Saiba como migrar seus fluxos de trabalho de CI/CD existentes para GitHub Actions._
 
 ## Links
+
+* [Migrando sua empresa para GitHub Actions](migrate-to-github-actions/migrate-an-enterprise.md)
+
+  Planeje e execute uma migração assistida por IA do sistema de CI/CD existente para GitHub Actions, movendo repositórios em ondas sem interromper a entrega.
 
 * [Usar GitHub Actions Importer para automatizar migrações](migrate-to-github-actions/automated-migrations.md)
 

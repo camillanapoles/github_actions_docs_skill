@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/reference/workflows-and-actions/events-that-trigger-workflows
-captured: '2026-11-23'
+captured: '2026-11-30'
 section: Reference / Workflows and actions
 ---
 
@@ -352,20 +352,18 @@ on:
 ```
 
 !!! note
-    Os status dos problemas estão dentro de prévia e só estão disponíveis para contas registradas na versão prévia. Os conteúdos do webhook e o `status_changed` tipo de atividade estão sujeitos a alterações.
+    Os status do problema estão em prévia pública e sujeitos a alterações. Os conteúdos do webhook e o `status_changed` tipo de atividade também podem ser alterados.
 
-Você também pode executar um fluxo de trabalho quando o status de um problema é alterado. Um fluxo de trabalho que usa o `status_changed` tipo de atividade é executado sempre que o status de um problema é alterado, inclusive quando um problema é criado, fechado ou reaberto. No fluxo de trabalho, as propriedades a seguir do `github.event` contexto descrevem a alteração.
+Você também pode executar um fluxo de trabalho quando o status de um problema é alterado. Um fluxo de trabalho que usa o `status_changed` tipo de atividade é executado sempre que o status de um problema é alterado. Isso inclui alterações de status causadas pela criação, fechamento, reabertura ou atribuição de uma issue ou por alterações em uma solicitação de pull vinculada. No fluxo de trabalho, as propriedades a seguir do `github.event` contexto descrevem a alteração.
 
-* `github.event.status` contém o status para o qual o issue foi alterado.
+* `github.event.status` contém o status para o qual o problema foi alterado.
 * `github.event.changes.status.from` contém o status anterior ou `null` se o problema não tinha um.
-* `github.event.issue.status` contém o status do problema quando o payload foi criado. Os payloads de cada `issues` tipo de atividade incluem essa propriedade.
+* `github.event.issue.status` contém o status da issue quando a carga foi criada. Os payloads de cada `issues` tipo de atividade incluem essa propriedade.
 
 Para obter mais informações, confira [Status de problemas, webhooks e fluxos de trabalho](https://docs.github.com/pt/issues/tracking-your-work-with-issues/using-issues/issue-status-webhooks-and-workflows).
 
 !!! important
-    Fluxos de trabalho que usam o evento `issues` sem `types` também são executados para `status_changed`. Esses fluxos de trabalho são executados sempre que alguém altera o status de um problema e executa um tempo extra quando um problema é criado, fechado ou reaberto, porque GitHub envia `status_changed` , bem como `opened`, `closed`ou `reopened`. Para evitar execuções inesperadas, liste os tipos de atividade de que seu fluxo de trabalho precisa.
-
-Durante o prévia, editores que validam arquivos de fluxo de trabalho, como o editor de fluxo de trabalho em GitHub, podem relatar `status_changed` como um tipo de atividade inválido. Pode ignorar este erro.
+    Fluxos de trabalho que usam o evento `issues` sem `types` também são executados para `status_changed`. Esses fluxos de trabalho são executados sempre que o status de um problema é alterado, incluindo alterações automáticas. Eles também são executados mais uma vez quando um problema é criado, fechado ou reaberto, e quando a atribuição de um problema altera seu status, pois GitHub envia `status_changed`, bem como `opened`, `closed`, `reopened` ou `assigned`. Para evitar execuções inesperadas, liste os tipos de atividade de que seu fluxo de trabalho precisa.
 
 Para encontrar um status, use seu ID. Você pode encontrar a ID de um status no `status` objeto de uma `status_changed` carga. Por exemplo, se o ID do status Em revisão for `8`, o fluxo de trabalho a seguir será executado quando um problema for movido para Em revisão.
 
@@ -542,8 +540,12 @@ Observe que o `GITHUB_SHA` desse evento é o último commit de mesclagem do bran
 
 Para solicitações de pull abertas e mescláveis, os fluxos de trabalho acionados pelo evento `pull_request` definem o `GITHUB_REF` para o branch de mesclagem. Como o `actions/checkout` usa o `GITHUB_REF` por padrão, ele faz o checkout do branch de mesclagem. Os testes de CI são executados no resultado mesclado, não apenas no branch principal:
 
-* `GITHUB_REF` é definido como `refs/pull/PULL_REQUEST_NUMBER/merge`.
-* `GITHUB_SHA` é o SHA da confirmação de mesclagem no branch de mesclagem
+* ```
+            `GITHUB_REF` é definido como `refs/pull/PULL_REQUEST_NUMBER/merge`.
+        ```
+* ```
+            `GITHUB_SHA` é o SHA do commit de mesclagem no branch de mesclagem
+  ```
 
 Para testar apenas os commits do branch principal sem simular uma mesclagem, faça o checkout do branch principal usando `github.event.pull_request.head.sha` em seu fluxo de trabalho.
 

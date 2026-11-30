@@ -6,7 +6,7 @@ documentType: subcategory
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/manage-runners/use-actions-runner-controller
-captured: '2026-11-23'
+captured: '2026-11-30'
 section: How tos / Manage runners
 ---
 

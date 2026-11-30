@@ -6,7 +6,7 @@ documentType: category
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/tutorials
-captured: '2026-11-23'
+captured: '2026-11-30'
 section: Actions
 ---
 
@@ -54,7 +54,7 @@ _Crie habilidades e conhecimento sobre o GitHub Actions por meio de atividades p
 
 * [Migrar para o GitHub Actions](tutorials/migrate-to-github-actions.md)
 
-  Aprenda como fazer a migração dos seus fluxos de trabalho de CI/CD existentes para GitHub Actions.
+  Saiba como migrar seus fluxos de trabalho de CI/CD existentes para GitHub Actions.
 
 * [Controlador de Ações Runner](tutorials/use-actions-runner-controller.md)
 
