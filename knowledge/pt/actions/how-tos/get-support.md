@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/get-support
-captured: '2026-11-30'
+captured: '2026-12-07'
 section: How tos
 ---
 
@@ -77,6 +77,7 @@ Se sua solicitação de suporte estiver fora do escopo com o qual nossa equipe p
 * Assistência detalhada com fluxos de trabalho e gerenciamento de dados
 * Suporte abrangente para personalização e instalação de ferramentas em GitHub Actions imagens personalizadas
 * Recursos em versão prévia. Os recursos Versão preliminar pública, versão prévia privada e versão prévia técnica estão fora do escopo de Suporte do GitHub.
+* GitHub Copilot recursos rotulados como experimentais. Para fins de suporte, esses recursos são tratados como recursos de visualização pública e estão fora do escopo de Suporte do GitHub.
 * GitHub Copilot Sugestões
 * GitHub Copilot dúvidas sobre consumo.
   Suporte do GitHub não audita nem divide o Copilot consumo de uso. O suporte pode explicar o modelo de cobrança e apontá-lo para a documentação de relatório de uso disponível, mas não pode determinar por que o uso parece alto ou por que o uso incluído foi esgotado mais cedo do que o esperado.

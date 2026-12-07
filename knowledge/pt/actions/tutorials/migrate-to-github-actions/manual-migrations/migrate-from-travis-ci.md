@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/tutorials/migrate-to-github-actions/manual-migrations/migrate-from-travis-ci
-captured: '2026-11-30'
+captured: '2026-12-07'
 section: Tutorials / Migrate to github actions / Manual migrations
 ---
 
@@ -27,7 +27,7 @@ Antes de iniciar sua migração para GitHub Actions, seria útil se familiarizar
 
 ## Comparar a execução do trabalho
 
-Para fornecer controle sobre quando as tarefas de CI são executadas, um GitHub Actions_fluxo de trabalho\_ usa *trabalhos* executados em paralelo por padrão. Cada trabalho contém *etapas* que são executadas em uma sequência definida por você. Se você precisa executar ações de configuração e limpeza para um trabalho, pode definir etapas em cada trabalho para realizar essas ações.
+Para fornecer controle sobre quando as tarefas de CI são executadas, um GitHub Actions *fluxo de trabalho* usa *trabalhos* executados em paralelo por padrão. Cada trabalho contém *etapas* que são executadas em uma sequência definida por você. Se você precisa executar ações de configuração e limpeza para um trabalho, pode definir etapas em cada trabalho para realizar essas ações.
 
 ## Principais semelhanças
 
@@ -246,7 +246,7 @@ jobs:
     steps:
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.7'
+          python-version: '3.12'
           architecture: 'x64'
       - run: python script.py
 ```

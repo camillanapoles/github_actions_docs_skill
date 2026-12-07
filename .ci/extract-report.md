@@ -2,13 +2,13 @@
 
 - **Fonte:** `api`  
 - **Idioma:** `pt`  
-- **Executado em:** 2026-11-30T15:27:32+00:00  
+- **Executado em:** 2026-12-07T15:20:22+00:00  
 - **Páginas OK:** 252  
 - **Falhas:** 0  
 - **Com avisos:** 22  
 - **Score de qualidade (0 = impecável):** 97 em 9 página(s)  
 - **Links internos íntegros:** 1764 (revertidos para URL absoluta: 7)  
-- **Bytes totais:** 2,555,707  
+- **Bytes totais:** 2,555,871  
 - **Headings totais:** 2,772  
 - **Blocos de código:** 1,130  
 - **Tabelas:** 131  
@@ -31,10 +31,10 @@
 | `actions/how-tos/deploy/configure-and-manage-deployments/control-deployments.md` | markdown da API com imperfeições (score=3{'table': 1, 'fence': 0, 'alert': 0, 'html': 0, 'bullet': 0, 'liquid': 0, 'noise': 0}); HTML não preservou o conteúdo (16573/17136 B, 0/15 headings) (score html=0) | 17,600 |
 | `actions/how-tos/create-and-publish-actions/using-immutable-releases-and-tags-to-manage-your-actions-releases.md` | poucos headings | 2,748 |
 | `actions/how-tos/manage-workflow-runs/skip-workflow-runs.md` | poucos headings | 3,209 |
-| `actions/how-tos/manage-workflow-runs/delete-a-workflow-run.md` | poucos headings | 1,808 |
+| `actions/how-tos/manage-workflow-runs/delete-a-workflow-run.md` | poucos headings | 1,784 |
 | `actions/how-tos/manage-workflow-runs/download-workflow-artifacts.md` | poucos headings | 3,498 |
 | `actions/how-tos/manage-runners/use-actions-runner-controller/deploy-runner-scale-sets.md` | markdown da API com imperfeições (score=5{'table': 0, 'fence': 1, 'alert': 0, 'html': 0, 'bullet': 0, 'liquid': 0, 'noise': 0}); HTML não melhorou o score (score html=5) | 57,704 |
-| `actions/how-tos/manage-runners/use-actions-runner-controller/use-arc-in-a-workflow.md` | markdown da API com imperfeições (score=5{'table': 0, 'fence': 1, 'alert': 0, 'html': 0, 'bullet': 0, 'liquid': 0, 'noise': 0}); HTML não melhorou o score (score html=5) | 4,464 |
+| `actions/how-tos/manage-runners/use-actions-runner-controller/use-arc-in-a-workflow.md` | markdown da API com imperfeições (score=5{'table': 0, 'fence': 1, 'alert': 0, 'html': 0, 'bullet': 0, 'liquid': 0, 'noise': 0}); HTML não melhorou o score (score html=5) | 4,446 |
 | `actions/how-tos/monitor-workflows/use-the-visualization-graph.md` | poucos headings | 1,847 |
 | `actions/how-tos/monitor-workflows/view-job-execution-time.md` | poucos headings | 2,232 |
 | `actions/reference/workflows-and-actions/workflow-cancellation.md` | poucos headings | 2,713 |

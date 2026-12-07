@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/concepts/runners/actions-runner-controller
-captured: '2026-11-30'
+captured: '2026-12-07'
 section: Concepts / Runners
 ---
 
@@ -202,6 +202,6 @@ Se você for novo no ARC, consulte [Comece a usar o Actions Runner Controller](.
 
 Quando estiver pronto para usar o ARC para executar fluxos de trabalho, consulte [Usar executores do Controlador do Executor de Ações em um fluxo de trabalho](../../how-tos/manage-runners/use-actions-runner-controller/use-arc-in-a-workflow.md).
 
-Você pode usar o nome de instalação do conjunto de escalas do runner ou definir o valor do campo `runnerScaleSetName` no seu arquivo [`values.yaml`](https://github.com/actions/actions-runner-controller/blob/master/charts/gha-runner-scale-set/values.yaml) como seu `runs-on` de destino. Você também pode atribuir vários rótulos a um conjunto de escalas para habilitar um roteamento de tarefas mais flexível. Para configurar rótulos para um conjunto de escalas de executor, defina o valor `runnerScaleSetLabels` no seu arquivo `values.yaml`. Consulte [Usar os executores auto-hospedados em um fluxo de trabalho](../../how-tos/manage-runners/self-hosted-runners/use-in-a-workflow.md).
+Você pode usar o nome de instalação do conjunto de escalas do runner ou definir o valor do campo `runnerScaleSetName` no seu arquivo [`values.yaml`](https://github.com/actions/actions-runner-controller/blob/master/charts/gha-runner-scale-set/values.yaml) como seu `runs-on` de destino. Você também pode atribuir vários rótulos a um conjunto de escalas para habilitar um roteamento de tarefas mais flexível. Para configurar rótulos para um conjunto de escalas de executor, defina o valor `scaleSetLabels` no seu arquivo `values.yaml`. Consulte [Usar os executores auto-hospedados em um fluxo de trabalho](../../how-tos/manage-runners/self-hosted-runners/use-in-a-workflow.md).
 
 Você pode dimensionar executores estaticamente ou dinamicamente, dependendo de suas necessidades. Confira [Como implantar conjuntos de dimensionamento de executores com o Actions Runner Controller](../../how-tos/manage-runners/use-actions-runner-controller/deploy-runner-scale-sets.md).

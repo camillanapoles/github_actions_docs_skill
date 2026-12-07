@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners
-captured: '2026-11-30'
+captured: '2026-12-07'
 section: How tos / Manage runners / Github hosted runners
 ---
 
@@ -45,7 +45,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v7
         with:
-          node-version: '14'
+          node-version: '24'
       - run: npm help
 
   Run-PSScriptAnalyzer-on-Windows:

@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/manage-runners/use-actions-runner-controller/use-arc-in-a-workflow
-captured: '2026-11-30'
+captured: '2026-12-07'
 section: How tos / Manage runners / Use actions runner controller
 ---
 
@@ -47,14 +47,14 @@ jobs:
 
 Os nomes do conjunto de dimensionamento do executor são exclusivos dentro do grupo de executores ao qual pertencem. Para implantar vários conjuntos de dimensionamento de executores com o mesmo nome, eles deverão pertencer a diferentes grupos de executores. Para obter mais informações sobre como especificar nomes do conjunto de dimensionamento de executores, confira [Como implantar conjuntos de dimensionamento de executores com o Actions Runner Controller](deploy-runner-scale-sets.md).
 
-Você pode usar o nome de instalação do conjunto de escalas do runner ou definir o valor do campo `runnerScaleSetName` no seu arquivo [`values.yaml`](https://github.com/actions/actions-runner-controller/blob/master/charts/gha-runner-scale-set/values.yaml) como seu `runs-on` de destino. Você também pode atribuir vários rótulos a um conjunto de escalas para habilitar um roteamento de tarefas mais flexível. Para configurar rótulos para um conjunto de escalas de executor, defina o valor `runnerScaleSetLabels` no seu arquivo `values.yaml`. Para obter mais informações, consulte [Como implantar conjuntos de dimensionamento de executores com o Actions Runner Controller](deploy-runner-scale-sets.md).
+Você pode usar o nome de instalação do conjunto de escalas do runner ou definir o valor do campo `runnerScaleSetName` no seu arquivo [`values.yaml`](https://github.com/actions/actions-runner-controller/blob/master/charts/gha-runner-scale-set/values.yaml) como seu `runs-on` de destino. Você também pode atribuir vários rótulos a um conjunto de escalas para habilitar um roteamento de tarefas mais flexível. Para configurar rótulos para um conjunto de escalas de executor, defina o valor `scaleSetLabels` no seu arquivo `values.yaml`. Para obter mais informações, consulte [Como implantar conjuntos de dimensionamento de executores com o Actions Runner Controller](deploy-runner-scale-sets.md).
 
 ## Usando rótulos para definir conjuntos de dimensionamento do executor de destino
 
-Você também pode atribuir vários rótulos a um conjunto de dimensionamento de executores e usá-los para direcionar corredores em seu fluxo de trabalho. Para configurar rótulos para um conjunto de instâncias de execução, defina os valores `runnerScaleSetLabels` em seu arquivo `values.yaml`.
+Você também pode atribuir vários rótulos a um conjunto de dimensionamento de executores e usá-los para direcionar corredores em seu fluxo de trabalho. Para configurar rótulos para um conjunto de instâncias de execução, defina os valores `scaleSetLabels` em seu arquivo `values.yaml`.
 
 ```
-runnerScaleSetLabels:
+scaleSetLabels:
   - linux
   - gpu
   - private-network

@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/reference/workflows-and-actions/dependency-caching
-captured: '2026-11-30'
+captured: '2026-12-07'
 section: Reference / Workflows and actions
 ---
 
@@ -294,7 +294,7 @@ Para o detalhamento dos gatilhos confiáveis versus os de baixa confiança, cons
 O executor expõe o modo efetivo na variável de ambiente `ACTIONS_CACHE_MODE`, e a ação `actions/cache` e o kit de ferramentas `@actions/cache` o respeitam. A restauração é ignorada quando o modo não permite leituras (`none` ou `write-only`), e o salvamento é ignorado quando o modo não permite gravações (`none` ou `read`). Quando uma operação de cache é ignorada devido ao modo, a ação registra uma mensagem informativa, e a etapa e a execução continuam sem falhar. Uma restauração ignorada é tratada como uma falha de cache; uma salvação ignorada simplesmente não é executada.
 
 !!! note
-    `ACTIONS_CACHE_MODE` é definido apenas no ambiente de ações de JavaScript e de contêiner do Docker. Ele não está disponível para `run` etapas, incluindo `run` etapas em ações compostas.
+    `ACTIONS_CACHE_MODE` é definido apenas no ambiente de ações JavaScript e de contêiner do Docker. Ele não está disponível para `run` etapas, incluindo `run` etapas em ações compostas.
 
 ### Acesso ao cache em fluxos de trabalho reutilizáveis
 

@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/manage-runners/larger-runners/use-larger-runners
-captured: '2026-11-30'
+captured: '2026-12-07'
 section: How tos / Manage runners / Larger runners
 ---
 
@@ -113,7 +113,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v7
         with:
-          node-version: '14'
+          node-version: '24'
       - run: npm install -g bats
       - run: bats -v
 ```
@@ -131,7 +131,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v7
         with:
-          node-version: '14'
+          node-version: '24'
       - run: npm install -g bats
       - run: bats -v
 ```

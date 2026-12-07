@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/manage-workflow-runs/delete-a-workflow-run
-captured: '2026-11-30'
+captured: '2026-12-07'
 section: How tos / Manage workflow runs
 ---
 
@@ -26,8 +26,8 @@ _Você pode excluir uma execução do fluxo de trabalho que foi concluída ou qu
 
    ![Captura de tela da barra lateral esquerda da guia "Ações". Um fluxo de trabalho, "CodeQL", é descrito em laranja escuro.](https://docs.github.com/assets/images/help/actions/superlinter-workflow-sidebar.png)
 
-4. Para excluir uma execução de fluxo de trabalho, selecione (Show options) e clique em **Excluir execução de fluxo de trabalho**.
+4. Para excluir uma execução de fluxo de trabalho, selecione (Show options)e clique em **Excluir execução do fluxo de trabalho**.
 
    ![Captura de tela de uma lista de execuções do fluxo de trabalho. À direita de uma execução, um ícone de três pontos horizontais está realçado com um contorno laranja.](https://docs.github.com/assets/images/help/settings/workflow-delete-run.png)
 
-5. Revise a solicitação de confirmação e clique em **Sim, excluir esta execução de fluxo de trabalho permanentemente**.
+5. Examine o prompt de confirmação e clique em **Sim, exclua essa execução de fluxo de trabalho**.

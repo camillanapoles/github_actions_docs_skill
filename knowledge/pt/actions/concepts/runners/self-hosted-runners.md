@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/concepts/runners/self-hosted-runners
-captured: '2026-11-30'
+captured: '2026-12-07'
 section: Concepts / Runners
 ---
 
@@ -14,7 +14,7 @@ section: Concepts / Runners
 
 _Você pode hospedar seus próprios executores e personalizar o ambiente usado para executar trabalhos em seus fluxos de trabalho GitHub Actions._
 
-Um executor auto-hospedado é um sistema que você implanta e gerencia para executar trabalhos do GitHub Actions no GitHub.
+Um executor auto-hospedado é um sistema que você implanta e gerencia para executar trabalhos de GitHub Actions sua própria infraestrutura.
 
 Executores auto-hospedados:
 

@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/administer/control-workflow-execution
-captured: '2026-11-30'
+captured: '2026-12-07'
 section: How tos / Administer
 ---
 
@@ -33,6 +33,7 @@ Para cada política que você definir, pense em:
 1. **Quais organizações ou repositórios** sua proteção terá como destino. Por exemplo, código aberto repositórios podem precisar de restrições mais rígidas sobre quem pode disparar fluxos de trabalho. Você pode direcionar repositórios por fatores como visibilidade, status de implantação ou propriedade personalizada.
 
    * O status de implantação é obtido do linked artifacts page de uma organização. Se isso for um fator importante, verifique se você está enviando registros de implantação sempre que um artefato for implantado. Consulte [Sobre artefatos vinculados](https://docs.github.com/pt/code-security/concepts/supply-chain-security/linked-artifacts).
+
    * Para criar e atribuir propriedades personalizadas, consulte [Como gerenciar propriedades personalizadas para repositórios na sua organização](https://docs.github.com/pt/organizations/managing-organization-settings/managing-custom-properties-for-repositories-in-your-organization).
 
 2. **Quais fluxos de trabalho** serão protegidos. Por exemplo, fluxos de trabalho que implantam código de produção podem precisar de um determinado nível de proteção, mas automações menos confidenciais podem não precisar do mesmo nível de proteção. Você pode definir o escopo de políticas para caminhos de fluxo de trabalho específicos ou fluxos de trabalho necessários.
