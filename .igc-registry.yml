@@ -7,7 +7,7 @@ linhagens:
   github-actions-docs-skill:
     branch: main
     base_sha: 0ddafab815385d69ea8f70d93c3479daa7f50175
-    checkpoint_ref: 0dff989cd16bd9e4371e16a68c2a2995a491a8c4
+    checkpoint_ref: feb28a205f13e385b8087068183dbc3f60502e0d
     ativa: true
     modo: continuidade
     estado_fsm: EXEC
@@ -19,9 +19,9 @@ linhagens:
     - DEV-2
     - DEV-3
     - DEV-4
-    ultima_verificacao: status 1 · 2/7 gates aprovados
+    ultima_verificacao: status 2 · 5/7 gates aprovados
     next_issue: 'D26: 679 avisos mkdocs --strict (pós-merge)'
-    atualizado_em: '2026-12-10'
+    atualizado_em: '2026-12-11'
     pr: '#2'
     gestor: guardian
     spec: .igc-spec.yml
