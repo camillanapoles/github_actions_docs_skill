@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/tutorials/migrate-to-github-actions/automated-migrations/azure-devops-migration
-captured: '2026-12-07'
+captured: '2026-12-14'
 section: Tutorials / Migrate to github actions / Automated migrations
 ---
 
@@ -88,7 +88,7 @@ GitHub Actions Importer não dá suporte à migração das seguintes tarefas:
 
 O `configure` comando da CLI é usado para definir as credenciais e as opções necessárias para GitHub Actions Importer trabalhar com Azure DevOps e GitHub.
 
-1. Criar um GitHubpersonal access token (classic). Para saber mais, confira [Gerenciar seus tokens de acesso pessoal](https://docs.github.com/pt/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic).
+1. Criar um GitHub personal access token (classic). Para saber mais, confira [Gerenciar seus tokens de acesso pessoal](https://docs.github.com/pt/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic).
 
    O token precisa ter o escopo `workflow`.
 
@@ -106,7 +106,7 @@ O `configure` comando da CLI é usado para definir as credenciais e as opções 
 
    Depois de criar o token, copie-o e salve-o em um local seguro para uso posterior.
 
-3. No seu terminal, execute o comando CLI GitHub Actions Importer`configure`:
+3. No terminal, execute o comando CLI GitHub Actions Importer `configure`:
 
             ```shell
    gh actions-importer configure
@@ -137,7 +137,7 @@ O `configure` comando da CLI é usado para definir as credenciais e as opções 
    Environment variables successfully updated.
    ```
 
-4. No terminal, execute o comando CLI GitHub Actions Importer`update` para se conectar ao GitHub PackagesContainer registry e garantir que a imagem do contêiner esteja atualizada para a versão mais recente:
+4. No terminal, execute o comando da CLI GitHub Actions Importer `update` para se conectar a GitHub Packages Container registry e garantir que a imagem de contêiner seja atualizada para a versão mais recente:
 
             ```shell
    gh actions-importer update
@@ -575,7 +575,7 @@ variables:
 - template: 'templates/vars.yml'
 
 steps:
-- template: "./templates/$"
+- template: "./templates/${{ variables.one }}"
 ```
 
 ```
@@ -609,7 +609,7 @@ parameters:
   - release_step
 steps:
 - ${{ each step in parameters.steps }}:
-    - template: "$-variables.yml"
+    - template: "${{ step }}-variables.yml"
 ```
 
 #### Parâmetros de modelo

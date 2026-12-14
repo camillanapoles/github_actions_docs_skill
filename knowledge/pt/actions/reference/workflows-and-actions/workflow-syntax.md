@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/reference/workflows-and-actions/workflow-syntax
-captured: '2026-12-07'
+captured: '2026-12-14'
 section: Reference / Workflows and actions
 ---
 
@@ -2473,7 +2473,7 @@ steps:
       entrypoint: /a/different/executable
 ```
 
-A palavra-chave `entrypoint` destina-se a ser usada com as ações de contêiner do Docker, mas você também pode usá-la com as ações JavaScript que não definem nenhuma entrada.
+A `entrypoint` palavra-chave deve ser usada com ações de contêiner do Docker. Em ações javaScript, ele funciona como qualquer outra [`jobs.<job_id>.steps[*].with`](#jobsjob_idstepswith) entrada.
 
 ## `jobs.<job_id>.steps[*].env`
 

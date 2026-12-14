@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/tutorials/migrate-to-github-actions/migrate-an-enterprise
-captured: '2026-12-07'
+captured: '2026-12-14'
 section: Tutorials / Migrate to github actions
 ---
 
@@ -36,7 +36,7 @@ Ao usar este guia, recomendamos começar com um piloto. Escolha um pequeno grupo
 
 Antes de converter qualquer coisa, decida como deve ser sua GitHub Actions configuração. Trate a migração como uma chance de melhorar seu sistema de CI/CD em vez de uma migração linha por linha. Os pipelines que cresceram ao longo dos anos em outro sistema geralmente contêm credenciais desnecessariamente amplas ou lógica duplicada.
 
-Para cada padrão em seu sistema existente, escolha o equivalente GitHub Actions que você deseja obter ao final.
+Para cada padrão em seu sistema existente, escolha o equivalente a GitHub Actions que você deseja obter ao final.
 
 | Em seu sistema existente | Apontar para GitHub Actions |
 | --- | --- |
@@ -44,7 +44,7 @@ Para cada padrão em seu sistema existente, escolha o equivalente GitHub Actions
 | Credenciais de nuvem de longa duração armazenadas no sistema de CI | Tokens de curta duração emitidos por meio do OpenID Connect (OIDC). Consulte [OpenID Connect](../../concepts/security/openid-connect.md). |
 | Etapas manuais de aprovação e promoção | Ambientes com regras de proteção de implantação. Consulte [Gerenciar ambientes para implantação](../../how-tos/deploy/configure-and-manage-deployments/manage-environments.md). |
 | Lógica de pipeline copiada entre muitos repositórios | Um pequeno número de fluxos de trabalho reutilizáveis que as equipes chamam. Consulte [Reutilizar fluxos de trabalho](../../how-tos/reuse-automations/reuse-workflows.md). |
-| Criar agentes com amplo acesso | Executores com escopo para as organizações e repositórios que precisam deles, com permissões de privilégio mínimo em cada fluxo de trabalho `GITHUB_TOKEN` |
+| Criar agentes com amplo acesso | Executores com escopo para as organizações e repositórios que precisam deles, com permissões de privilégio mínimo `GITHUB_TOKEN` em cada fluxo de trabalho |
 
 Identifique os portões e verificações em seu sistema existente e verifique se você pode implementá-los com GitHub Actions. Identifique todos os processos, integrações e ferramentas de terceiros que serão afetadas pela sua migração e faça um plano para quaisquer atualizações que você precise fazer.
 
@@ -71,13 +71,13 @@ Antes de converter os pipelines, faça o inventário das credenciais e dos valor
 
 Para cada valor que um pipeline usa, decida:
 
-* **É sensível?** Armazene credenciais, tokens e chaves como secrets. Armazene configurações não confidenciais, como nomes de região e sinalizadores de recursos, como variáveis. Confira [Usar segredos em ações do GitHub](../../how-tos/write-workflows/choose-what-workflows-do/use-secrets.md) e [Armazenar informações em variáveis](../../how-tos/write-workflows/choose-what-workflows-do/use-variables.md).
+* **É sensível?** Armazene credenciais, tokens e chaves como segredos. Armazene configurações não confidenciais, como nomes de região e sinalizadores de recursos, como variáveis. Confira [Usar segredos em ações do GitHub](../../how-tos/write-workflows/choose-what-workflows-do/use-secrets.md) e [Armazenar informações em variáveis](../../how-tos/write-workflows/choose-what-workflows-do/use-variables.md).
 * **Quem precisa disso?** Armazene-o no nível mais estreito que funciona: um ambiente, um repositório ou uma organização com acesso limitado a repositórios selecionados.
 * **Você pode removê-lo?** Se o valor for uma credencial de nuvem de longa duração, planeje substituí-lo pelo OIDC, em que o provedor de nuvem e a implantação dão suporte a ele.
 
 Registrar nomes e escopos de segredo em seu inventário, nunca valores secretos.
 
-Você desejará criar novas credenciais com escopo restrito para GitHub Actions em vez de copiar as credenciais do sistema antigo. Isso significa que você poderá revogar as credenciais antigas na desativação sem quebrar nada.
+Você desejará criar novas credenciais com escopo restrito para GitHub Actions em vez de copiar as credenciais do sistema antigo. Isso significa que você poderá revogar as credenciais antigas na descontinuação sem quebrar nada.
 
 ## Criar ferramentas de IA para migração
 
@@ -128,9 +128,12 @@ Execute os pipelines antigos e novos em paralelo até ter certeza de que os novo
 
 Depois que o piloto for bem-sucedido, use o que você aprendeu para atualizar seu processo. Em seguida, migre os pipelines restantes em ondas, aplicando o que você aprende ao longo do caminho para minimizar a interrupção.
 
-1. **Identifique as fases.** Agrupe os repositórios restantes por sistema de CI/CD de origem e complexidade e migre um grupo de cada vez. Decida se uma equipe central migrará cada onda ou se as equipes migrarão seus próprios repositórios usando os padrões definidos durante o piloto. Repita as etapas neste guia para cada onda, desativando o sistema antigo somente quando a migração completa for concluída.
+1. ```
+             **Identifique as ondas.** Agrupe os repositórios restantes por sistema de CI/CD de origem e complexidade e migre um grupo de cada vez. Decida se uma equipe central migrará cada onda ou se as equipes migrarão seus próprios repositórios usando os padrões definidos durante o piloto. Repita as etapas neste guia para cada onda, desativando o sistema antigo somente quando a migração completa for concluída.
+            ```
 2. **Defina um prazo.** Defina uma data para desativar o sistema antigo, como o fim do contrato com seu provedor atual, e informe as equipes antecipadamente. Examine a cadência da sua empresa e a carga de trabalho de cada equipe individual e agende a migração de cada equipe em um momento que não afetará sua capacidade de entrega. Podem mostrar os sucessos de outras equipas para garantir que a migração é possível e desejável.
 
+   ```
 ## Desativar o sistema antigo
 
 Mantenha o sistema antigo disponível para repositórios fora do piloto que ainda dependem dele. Depois que cada repositório na migração completa for migrado, você poderá desativar completamente o sistema antigo.
@@ -139,4 +142,4 @@ Mantenha o sistema antigo disponível para repositórios fora do piloto que aind
 2. Desabilite todos os pipelines restantes no sistema de CI/CD antigo e arquive ou remova a configuração do pipeline de origem de seus repositórios.
 3. Revogar credenciais usadas somente pelo sistema antigo. Para credenciais compartilhadas, coordene com as outras equipes que as usam antes de rotacioná-las ou substituí-las.
 4. Desligue o sistema antigo e certifique-se de que ninguém possa ativá-lo novamente.
-5. Atualize seu inventário para registrar que a desativação está concluída.
+5. Atualize seu inventário para registrar que a descontinuação está concluída.

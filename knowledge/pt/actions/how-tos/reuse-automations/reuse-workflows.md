@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/reuse-automations/reuse-workflows
-captured: '2026-12-07'
+captured: '2026-12-14'
 section: How tos / Reuse automations
 ---
 

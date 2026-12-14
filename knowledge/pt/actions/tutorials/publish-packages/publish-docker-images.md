@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/tutorials/publish-packages/publish-docker-images
-captured: '2026-12-07'
+captured: '2026-12-14'
 section: Tutorials / Publish packages
 ---
 

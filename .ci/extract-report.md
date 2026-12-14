@@ -2,13 +2,13 @@
 
 - **Fonte:** `api`  
 - **Idioma:** `pt`  
-- **Executado em:** 2026-12-07T15:20:22+00:00  
+- **Executado em:** 2026-12-14T20:53:18+00:00  
 - **Páginas OK:** 252  
 - **Falhas:** 0  
 - **Com avisos:** 22  
 - **Score de qualidade (0 = impecável):** 97 em 9 página(s)  
 - **Links internos íntegros:** 1764 (revertidos para URL absoluta: 7)  
-- **Bytes totais:** 2,555,871  
+- **Bytes totais:** 2,555,966  
 - **Headings totais:** 2,772  
 - **Blocos de código:** 1,130  
 - **Tabelas:** 131  
@@ -41,7 +41,7 @@
 | `actions/reference/workflows-and-actions/dockerfile-support.md` | markdown da API com imperfeições (score=5{'table': 0, 'fence': 1, 'alert': 0, 'html': 0, 'bullet': 0, 'liquid': 0, 'noise': 0}); HTML não melhorou o score (score html=5) | 7,019 |
 | `actions/reference/limits.md` | markdown da API com imperfeições (score=24{'table': 8, 'fence': 0, 'alert': 0, 'html': 0, 'bullet': 0, 'liquid': 0, 'noise': 0}); HTML não preservou o conteúdo (14901/15426 B, 0/8 headings) (score html=0) | 15,806 |
 | `actions/tutorials/build-and-test-code/ruby.md` | markdown da API com imperfeições (score=5{'table': 0, 'fence': 1, 'alert': 0, 'html': 0, 'bullet': 0, 'liquid': 0, 'noise': 0}); HTML não melhorou o score (score html=5) | 14,240 |
-| `actions/tutorials/migrate-to-github-actions/automated-migrations/azure-devops-migration.md` | markdown da API com imperfeições (score=5{'table': 0, 'fence': 1, 'alert': 0, 'html': 0, 'bullet': 0, 'liquid': 0, 'noise': 0}); HTML não melhorou o score (score html=5) | 40,499 |
+| `actions/tutorials/migrate-to-github-actions/automated-migrations/azure-devops-migration.md` | markdown da API com imperfeições (score=5{'table': 0, 'fence': 1, 'alert': 0, 'html': 0, 'bullet': 0, 'liquid': 0, 'noise': 0}); HTML não melhorou o score (score html=5) | 40,528 |
 | `actions/tutorials/migrate-to-github-actions/automated-migrations/travis-ci-migration.md` | markdown da API com imperfeições (score=40{'table': 1, 'fence': 0, 'alert': 0, 'html': 37, 'bullet': 0, 'liquid': 0, 'noise': 0}); HTML não preservou o conteúdo (23386/27792 B, 0/34 headings) (score html=0) | 28,289 |
 
 ## Amostra (10 primeiras páginas)
