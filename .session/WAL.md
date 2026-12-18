@@ -753,3 +753,6 @@ Nunca editar/apagar entrada — correção é entrada nova.
 | 2026-12-18T05:22:46+00:00 | EMIT-PREP ralf-50231733310@383133e2a070 | FIX | emissão autorizada para gate site | emit_guard (E2) | chave=ralf-50231733310@383133e2a070 | 383133e2a070 |
 | 2026-12-18T05:22:47+00:00 | CI run 50231733310 (guardian) | FIX | execução do gate 'guardian' no CI | pipeline gate-driven + testes determinísticos | status 2 · 5/7 gates aprovados | 383133e2a070 |
 | 2026-12-18T05:36:18+00:00 | CI run 50233346319 (pipeline) | FIX | execução do gate 'pipeline' no CI | pipeline gate-driven + testes determinísticos | status 1 · 2/7 gates aprovados | 6e0919793399 |
+| 2026-12-18T12:45:05+00:00 | AUDIT | CONTINUE | gestor único audita escopo global (spec) e pendências | audit(): registry + DEBT.md + gates medidos + sweep G5 | 17 débitos abertos (5 bloqueantes); gates vermelhos {'site': 2, 'release': 2} | - |
+| 2026-12-18T12:45:05+00:00 | EMIT-PREP ralf-50297944944@1340eb461d25 | FIX | emissão autorizada para gate site | emit_guard (E2) | chave=ralf-50297944944@1340eb461d25 | 1340eb461d25 |
+| 2026-12-18T12:45:06+00:00 | CI run 50297944944 (guardian) | FIX | execução do gate 'guardian' no CI | pipeline gate-driven + testes determinísticos | status 2 · 5/7 gates aprovados | 1340eb461d25 |
