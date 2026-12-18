@@ -1,7 +1,7 @@
 {
-  "id": "igc.guardian:336054c0f5",
+  "id": "igc.guardian:348d2f8229",
   "blueprint": "gate-driven-bpmn/1",
-  "checkpoint_ref": "1340eb461d25d771fb3ba84d6d514eaad51f7402",
+  "checkpoint_ref": "ca0019158262cd466bdfdc4ffc4c12b9a8653a5f",
   "gate": "igc.guardian",
   "action": "ralf",
   "status": 3,
@@ -43,15 +43,15 @@
         "spec_gate": "site"
       },
       "LOGGAR": {
-        "wal_entries": 749,
-        "wal_hash": "f3a5636698834630",
-        "checkpoint": "1340eb461d25"
+        "wal_entries": 753,
+        "wal_hash": "89fa22c98b6d4350",
+        "checkpoint": "ca0019158262"
       },
       "FECHAR": {
         "emissao_status": 0,
         "classe": "FIX",
-        "chave": "ralf-50297944944",
-        "checkpoint_ref": "1340eb461d25d771fb3ba84d6d514eaad51f7402",
+        "chave": "ralf-50396988394",
+        "checkpoint_ref": "ca0019158262cd466bdfdc4ffc4c12b9a8653a5f",
         "idempotente": false
       }
     },
@@ -62,10 +62,10 @@
       "spec_gate": "site"
     },
     "gestor": "guardian",
-    "run_id": "50297944944",
+    "run_id": "50396988394",
     "critico": false
   },
-  "started_at": "2026-12-18T12:45:05+00:00",
-  "finished_at": "2026-12-18T12:45:05+00:00",
-  "duration_s": 0.057
+  "started_at": "2026-12-18T21:58:54+00:00",
+  "finished_at": "2026-12-18T21:58:54+00:00",
+  "duration_s": 0.058
 }
