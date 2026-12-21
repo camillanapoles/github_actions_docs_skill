@@ -6,7 +6,7 @@ documentType: product
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: Actions
 ---
 
@@ -321,6 +321,10 @@ _Automatize, personalize e execute seus fluxos de trabalho de desenvolvimento de
 * [Configurando o OpenID Connect no Docker](how-tos/secure-your-work/security-harden-deployments/oidc-in-docker.md)
 
   Use o OpenID Connect em seus fluxos de trabalho para autenticar com o Docker sem armazenar credenciais de longa duração.
+
+* [Configuring workload federation for GitHub Apps](how-tos/secure-your-work/security-harden-deployments/workload-federation-in-github-apps.md)
+
+  Authenticate as a GitHub App in your workflows without storing the app's private key as a secret.
 
 * [Configurando OpenID Connect na Google Cloud Platform](how-tos/secure-your-work/security-harden-deployments/oidc-in-google-cloud-platform.md)
 

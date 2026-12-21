@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/tutorials/migrate-to-github-actions/migrate-an-enterprise
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: Tutorials / Migrate to github actions
 ---
 
@@ -83,16 +83,16 @@ Você desejará criar novas credenciais com escopo restrito para GitHub Actions 
 
 Muitas empresas tiveram sucesso usando agentes de IA para converter pipelines. Os agentes são bons em lidar com a imprevisibilidade de pipelines do mundo real e na implementação dos padrões da sua organização.
 
-[actions-migrations-via-copilot](https://github.com/github/actions-migrations-via-copilot) inclui mapeamentos de sintaxe e um conjunto de linha de base de padrões de migração, como fixar ações em SHAs de commit verificados e definir permissões de privilégio mínimo. Trate-os como um ponto de partida e estenda-os com os próprios padrões da sua organização.
+[actions-migrations-via-copilot](https://github.com/github/actions-migrations-via-copilot) inclui mapeamentos de sintaxe e um conjunto de linha de base de padrões de migração, como fixar ações para confirmar SHAs verificados e definir permissões de privilégio mínimo. Trate-os como um ponto de partida e estenda-os com os próprios padrões da sua organização.
 
 Se você estiver criando ferramentas personalizadas, poderá criar agentes personalizados, habilidades ou plug-ins com padrões de migração compartilhados.
 
 ### Definir padrões de migração compartilhados
 
-Forneça aos migradores os padrões de migração da sua organização. Por exemplo:
+Defina os padrões de migração da sua organização. Por exemplo:
 
 * **Ações aprovadas.** Especifique as ações aprovadas e verifique suas referências de dependência.
-  Se suas organizações usarem os arquivos de bloqueio de dependência de fluxo de trabalho, os fluxos de trabalho migrados poderão fazer referência a uma tag, e os arquivos de bloqueio poderão bloquear tags para uma SHA do commit. Caso contrário, exija que os fluxos de trabalho incluam SHAs de commit de comprimento completo para referências a ações externas. Consulte [Arquivos de bloqueio de dependências do fluxo de trabalho](../../concepts/security/workflow-dependency-lockfiles.md).
+  Se suas organizações usarem os arquivos de bloqueio de dependência de fluxo de trabalho, os fluxos de trabalho migrados poderão fazer referência a uma tag, e os arquivos de bloqueio poderão bloquear tags para uma SHA de commit. Caso contrário, exija que os fluxos de trabalho incluam SHAs de commit de comprimento completo para referências a ações externas. Consulte [Arquivos de bloqueio de dependências do fluxo de trabalho](../../concepts/security/workflow-dependency-lockfiles.md).
 * **Permissões de token.** Exija permissões explícitas com o menor privilégio possível `GITHUB_TOKEN`, concedendo permissões adicionais apenas aos trabalhos que precisam delas.
 * **Segredos e configuração.** Defina convenções de nomenclatura de segredo e de variável de configuração e acesso à organização, ao repositório e ao ambiente com escopo adequado. Mantenha os valores de credencial fora do código-fonte, dos prompts e dos relatórios.
 * **Comportamento e validação.** Preservar o comportamento do fluxo de trabalho e os portões de aprovação de implantação, e exigir testes representativos contra o sistema de origem. Exigir um relatório que identifique explicitamente controles ausentes ou não convertidos.
@@ -101,13 +101,17 @@ Continue a refinar esses padrões após o piloto e cada onda de migração subse
 
 ## Executar a migração
 
-Use suas novas ferramentas e padrões de IA para ajudar as pessoas a migrar pipelines. Faça isso para o piloto primeiro, depois planeje ondas para os pipelines restantes.
+Com os padrões da sua organização em vigor, você está pronto para migrar pipelines, começando com sua onda piloto.
 
-### Consolidar em código reutilizável
+### 1. Identificar responsáveis pela migração
+
+Identifique as equipes que serão responsáveis pela migração de pipelines e envie-lhes os recursos e instruções necessários. Como um bom ponto de partida, você pode enviar às pessoas o guia cookbook [Migrando fluxos de trabalho de CI/CD para GitHub Actions](https://docs.github.com/pt/enterprise-cloud@latest/copilot/tutorials/copilot-cookbook/refactor-code/migrate-cicd-workflows) Copilot. Este guia já inclui muitas das recomendações deste artigo, e você pode complementá-lo com os padrões da sua própria organização.
+
+### 2. Consolidar em um código reutilizável
 
 Examine cada onda de migração em busca de padrões que se repitam entre repositórios, como as mesmas etapas de build, teste ou implantação. Substitua esses padrões por um pequeno número de fluxos de trabalho reutilizáveis e adicione-os aos padrões de migração para a próxima onda.
 
-### Verificar a conversão antes do cutover
+### 3. Verificar a conversão antes da entrada em produção
 
 Verifique cada fluxo de trabalho convertido antes da virada. Execute um linter como [actionlint](https://github.com/rhysd/actionlint) para detectar erros de sintaxe e, em seguida, execute fluxos de trabalho representativos e confirme se os resultados correspondem ao sistema de origem.
 
@@ -128,12 +132,9 @@ Execute os pipelines antigos e novos em paralelo até ter certeza de que os novo
 
 Depois que o piloto for bem-sucedido, use o que você aprendeu para atualizar seu processo. Em seguida, migre os pipelines restantes em ondas, aplicando o que você aprende ao longo do caminho para minimizar a interrupção.
 
-1. ```
-             **Identifique as ondas.** Agrupe os repositórios restantes por sistema de CI/CD de origem e complexidade e migre um grupo de cada vez. Decida se uma equipe central migrará cada onda ou se as equipes migrarão seus próprios repositórios usando os padrões definidos durante o piloto. Repita as etapas neste guia para cada onda, desativando o sistema antigo somente quando a migração completa for concluída.
-            ```
+1. **Identificar fases.** Agrupe os repositórios restantes por sistema de CI/CD de origem e complexidade e migre um grupo de cada vez. Decida se uma equipe central migrará cada onda ou se as equipes migrarão seus próprios repositórios usando os padrões definidos durante o piloto. Repita as etapas neste guia para cada onda, desativando o sistema antigo somente quando a migração completa for concluída.
 2. **Defina um prazo.** Defina uma data para desativar o sistema antigo, como o fim do contrato com seu provedor atual, e informe as equipes antecipadamente. Examine a cadência da sua empresa e a carga de trabalho de cada equipe individual e agende a migração de cada equipe em um momento que não afetará sua capacidade de entrega. Podem mostrar os sucessos de outras equipas para garantir que a migração é possível e desejável.
 
-   ```
 ## Desativar o sistema antigo
 
 Mantenha o sistema antigo disponível para repositórios fora do piloto que ainda dependem dele. Depois que cada repositório na migração completa for migrado, você poderá desativar completamente o sistema antigo.

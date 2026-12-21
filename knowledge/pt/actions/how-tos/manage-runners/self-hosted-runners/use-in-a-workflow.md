@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/manage-runners/self-hosted-runners/use-in-a-workflow
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: How tos / Manage runners / Self hosted runners
 ---
 
@@ -23,7 +23,7 @@ Se você tiver `repo: write` acesso a um repositório, poderá exibir uma lista 
 
    ![Captura de tela das guias do repositório "github/docs". A guia "Ações" está realçada com um contorno laranja.](https://docs.github.com/assets/images/help/repository/actions-tab-global-nav-update.png)
 3. Na barra lateral esquerda, na seção "Management", clique em **(server) Runners**.
-4. Clique na guia **Auto-hospedado** na parte superior da lista de executores.
+4. Clique na guia **Runners auto-hospedados** na parte superior da lista de runners.
 5. Revise a lista de executores auto-hospedados disponíveis para o repositório. Essa lista inclui os executores auto-hospedados e os conjuntos de dimensionamento de executores criados com Actions Runner Controller. Para saber mais, confira [Controlador de Ações Runner](../../../concepts/runners/actions-runner-controller.md).
 6. Opcionalmente, para copiar o rótulo de um corredor para usá-lo em um fluxo de trabalho, clique em (More options) à direita do corredor e clique em **Copiar rótulo**.
 

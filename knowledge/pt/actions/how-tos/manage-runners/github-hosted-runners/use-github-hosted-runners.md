@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/manage-runners/github-hosted-runners/use-github-hosted-runners
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: How tos / Manage runners / Github hosted runners
 ---
 

@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/reference/workflows-and-actions/workflow-syntax
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: Reference / Workflows and actions
 ---
 
@@ -693,8 +693,8 @@ Esse gatilho só recebe eventos quando o arquivo de fluxo de trabalho está na r
 O fluxo de trabalho disparado recebe os dados de entrada no contexto `inputs`. Para obter mais informações, confira [Contextos](contexts.md#inputs-context).
 
 !!! note
-    * O fluxo de trabalho também receberá as entradas no contexto de `github.event.inputs`. As informações no contexto `inputs` e no contexto `github.event.inputs` são idênticas, exceto que o contexto `inputs` preserva valores boolianos como boolianos em vez de convertê-los em cadeias de caracteres. O tipo `choice` é resolvido para uma cadeia de caracteres e é uma única opção selecionável.
-    * O número máximo de propriedades de nível superior é `inputs` 25 .
+    * Para `workflow_dispatch`, o fluxo de trabalho também recebe as entradas no contexto `github.event.inputs`, em que todos os valores de entrada são cadeias de caracteres. No contexto `boolean`, as entradas `inputs` são booleanas, e todos os outros tipos declarados, incluindo `number`, são cadeias de caracteres. O tipo `choice` é resolvido para uma cadeia de caracteres e é uma única opção selecionável.
+    * O número máximo de propriedades de nível superior para `inputs` é 25 .
     * O conteúdo máximo para `inputs` é de 65.535 caracteres.
 
 ### Exemplo de `on.workflow_dispatch.inputs`
@@ -741,6 +741,10 @@ Um booliano que especifica se a entrada precisa ser fornecida.
 ## `on.workflow_dispatch.inputs.<input_id>.type`
 
 O valor deste parâmetro é uma string que especifica o tipo de dados da entrada. Precisa ser `boolean`, `choice`, `number`, `environment` ou `string`.
+
+O `environment` tipo preenche uma lista suspensa na caixa de diálogo **Executar fluxo de trabalho** com ambientes de repositório existentes e fornece o nome do ambiente selecionado como uma cadeia de caracteres. Ao contrário de `choice`, ele não aceita `options`.
+
+Selecionar uma entrada de ambiente não associa um job a esse ambiente. Para aplicar as regras de proteção de implantação do ambiente pré-configurado pretendido e controlar o acesso a seus segredos, defina o ambiente do trabalho como esse nome. Para obter mais informações, consulte [`jobs.<job_id>.environment`](#jobsjob_idenvironment).
 
 ## `on.workflow_dispatch.inputs.<input_id>.description`
 
@@ -2223,7 +2227,7 @@ jobs:
 
 `docker://{host}/{image}:{tag}`
 
-Uma imagem pública do Docker no registro público do Docker GitHub Packages Container registry.
+Uma imagem do Docker pública no GitHub Packages Container registry.
 
 ```yaml
 jobs:
@@ -3217,7 +3221,7 @@ Contextos de expressão permitidos: `github`, `needs`, `strategy`, `matrix`, `se
 
 ## Folha de dados de padrão de filtro
 
-Você pode usar caracteres especiais em filtros de nome de caminho, branch, tag e fluxo de trabalho.
+Você pode usar caracteres especiais nos filtros de caminho, de ramificação, de marcação e de nome de workflow.
 
 * `*`: corresponde a zero ou mais caracteres, mas não corresponde ao caractere `/`. Por exemplo, `Octo*` corresponde a `Octocat`.
 * `**`: corresponde a zero ou mais de qualquer caractere.

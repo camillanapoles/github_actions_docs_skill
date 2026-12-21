@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/reference/security/securely-using-pull_request_target
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: Reference / Security
 ---
 
@@ -58,42 +58,16 @@ As solicitações pwn também não são exclusivas para `pull_request_target`. Q
 ```
 ## Política padrão para `pull_request_target`
 
-Para ajudar a proteger seus fluxos de trabalho contra solicitações de pull não confiáveis, GitHub fornece uma política de evento padrão que bloqueia o `pull_request_target` evento em repositórios públicos.
+Para ajudar a proteger seus fluxos de trabalho contra solicitações de pull não confiáveis, GitHub fornece uma política de evento padrão que bloqueia o `pull_request_target` evento em repositórios públicos. Para obter mais informações sobre políticas, consulte [Sobre as políticas do Actions](../../concepts/about-actions-policies.md).
 
-### Como funciona a política padrão
-
-Para repositórios públicos que ainda não têm uma política de evento actions aplicável, GitHub adiciona uma política padrão que bloqueia os fluxos de trabalho disparados por `pull_request_target`. Para obter mais informações sobre políticas, consulte [Sobre as políticas do Actions](../../concepts/about-actions-policies.md).
-
-<!-- expires 2026-12-02 -->
-
-<!-- default policy flips to active -->
-
-A política padrão:
-
-* Não se aplica a repositórios privados ou internos.
-* Não substitui uma política de evento aplicável que você já configurou.
-* Atualmente, é executado no modo **de avaliação** . Nesse modo, as execuções do fluxo de trabalho continuam, mas você pode usar as informações da política para identificar execuções que seriam bloqueadas após a aplicação da política.
-
-Em 2 de dezembro de 2026, GitHub imporá a política `pull_request_target` padrão para repositórios afetados que estavam usando a política padrão `pull_request_target` antes da disponibilidade geral.
-
-<!-- end expires 2026-12-02 -->
-
-### Revisar o impacto antes da imposição
-
-Enquanto a política estiver no modo de avaliação, examine seus insights de política para identificar os fluxos de trabalho que usam `pull_request_target` e serão bloqueados quando a política for imposta.
-
-Para cada fluxo de trabalho afetado, decida se `pull_request_target` ainda é necessário:
-
-* Se o fluxo de trabalho não precisar `pull_request_target`, atualize-o para usar um evento mais seguro quando apropriado, como `pull_request`.
-* Se o fluxo de trabalho precisar continuar a usar `pull_request_target`, crie ou atualize uma política de evento de Ações aplicável que permita `pull_request_target`explicitamente.
-* Se você não quiser permitir `pull_request_target`, deixe a política padrão em vigor. Após a imposição, GitHub bloqueará os fluxos de trabalho disparados por esse evento.
-
-!!! warning
-    `pull_request_target` Permitir somente quando for necessário. Os fluxos de trabalho acionados por este evento não devem obter, compilar nem executar código de um pull request não confiável com acesso aos segredos do repositório ou a um `GITHUB_TOKEN` privilegiado.
+A política padrão não se aplica a repositórios privados ou internos e não substitui uma política de evento aplicável que você já configurou.
 
 Para obter mais informações sobre como configurar políticas de eventos e exibir insights, consulte [Controle da execução de GitHub Actions fluxos de trabalho](../../how-tos/administer/control-workflow-execution.md). Para gerenciar políticas programaticamente, consulte [Pontos de extremidade da API REST para políticas de GitHub Actions](https://docs.github.com/pt/rest/actions/policies).
 
 ## Decidir se deve ser usado `pull_request_target`
+
+!!! warning
+    `pull_request_target` Permitir somente quando for necessário. Os fluxos de trabalho acionados por este evento não devem obter, compilar nem executar código de um pull request não confiável com acesso aos segredos do repositório ou a um `GITHUB_TOKEN` privilegiado.
 
 Alguns fluxos de trabalho precisam obter o código da solicitação pull de uma bifurcação com mais privilégios, e foi por isso que `pull_request_target` foi criado desde o início. Por exemplo, gerar relatórios de cobertura que exigem um registro privado de artefatos ou gerar e executar verificações autenticadas nas alterações introduzidas pelo pull request. Considere as perguntas abaixo antes de usar `pull_request_target` ou ativar a flag `allow-unsafe-pr-checkout` em `actions/checkout`.
 

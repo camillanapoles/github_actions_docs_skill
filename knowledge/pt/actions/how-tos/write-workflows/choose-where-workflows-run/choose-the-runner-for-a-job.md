@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/write-workflows/choose-where-workflows-run/choose-the-runner-for-a-job
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: How tos / Write workflows / Choose where workflows run
 ---
 

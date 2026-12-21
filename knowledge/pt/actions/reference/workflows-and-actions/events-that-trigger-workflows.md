@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/reference/workflows-and-actions/events-that-trigger-workflows
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: Reference / Workflows and actions
 ---
 
@@ -357,7 +357,7 @@ on:
 Você também pode executar um fluxo de trabalho quando o status de um problema é alterado. Um fluxo de trabalho que usa o `status_changed` tipo de atividade é executado sempre que o status de um problema é alterado. Isso inclui alterações de status causadas pela criação, fechamento, reabertura ou atribuição de uma issue ou por alterações em uma solicitação de pull vinculada. No fluxo de trabalho, as propriedades a seguir do `github.event` contexto descrevem a alteração.
 
 * `github.event.status` contém o status para o qual o problema foi alterado.
-* `github.event.changes.status.from` contém o status anterior ou `null` se o problema não tinha um.
+* `github.event.changes.status.from` contém o status anterior ou `null` se o issue não tinha um.
 * `github.event.issue.status` contém o status da issue quando a carga foi criada. Os payloads de cada `issues` tipo de atividade incluem essa propriedade.
 
 Para obter mais informações, confira [Status de problemas, webhooks e fluxos de trabalho](https://docs.github.com/pt/issues/tracking-your-work-with-issues/using-issues/issue-status-webhooks-and-workflows).
@@ -540,12 +540,8 @@ Observe que o `GITHUB_SHA` desse evento é o último commit de mesclagem do bran
 
 Para solicitações de pull abertas e mescláveis, os fluxos de trabalho acionados pelo evento `pull_request` definem o `GITHUB_REF` para o branch de mesclagem. Como o `actions/checkout` usa o `GITHUB_REF` por padrão, ele faz o checkout do branch de mesclagem. Os testes de CI são executados no resultado mesclado, não apenas no branch principal:
 
-* ```
-            `GITHUB_REF` é definido como `refs/pull/PULL_REQUEST_NUMBER/merge`.
-        ```
-* ```
-            `GITHUB_SHA` é o SHA do commit de mesclagem no branch de mesclagem
-  ```
+* `GITHUB_REF` é definido como `refs/pull/PULL_REQUEST_NUMBER/merge`.
+* `GITHUB_SHA` é o SHA da confirmação de mesclagem no branch de mesclagem
 
 Para testar apenas os commits do branch principal sem simular uma mesclagem, faça o checkout do branch principal usando `github.event.pull_request.head.sha` em seu fluxo de trabalho.
 
@@ -962,7 +958,7 @@ on:
                 ```yaml
     jobs:
         job_name:
-            if: $true
+            if: ${{ github.event.registry_package.package_version.container_metadata.tag.name != '' }}
     ```
 
 Executa o fluxo de trabalho quando ocorre atividade relacionada a GitHub Packages em seu repositório. Para obter mais informações, consulte [GitHub Packages Documentação](https://docs.github.com/pt/packages).
@@ -1242,9 +1238,11 @@ on: workflow_dispatch
 
 É possível configurar as propriedades de entrada definidas por personalização, os valores-padrão de entrada e as entradas obrigatórias para o evento diretamente no seu fluxo de trabalho. Ao disparar o evento, você pode fornecer a `ref` e qualquer `inputs`. Quando o fluxo de trabalho é executado, você pode acessar os valores de entrada no contexto `inputs`. Para obter mais informações, confira [Referência de contextos](contexts.md).
 
+Para os tipos de entrada com suporte, consulte [`on.workflow_dispatch.inputs.<input_id>.type`](workflow-syntax.md#onworkflow_dispatchinputsinput_idtype).
+
 !!! note
-    * O fluxo de trabalho também receberá as entradas no contexto de `github.event.inputs`. As informações no contexto `inputs` e no contexto `github.event.inputs` são idênticas, exceto que o contexto `inputs` preserva valores boolianos como boolianos em vez de convertê-los em cadeias de caracteres. O tipo `choice` é resolvido para uma cadeia de caracteres e é uma única opção selecionável.
-    * O número máximo de propriedades de nível superior é `inputs` 25 .
+    * Para `workflow_dispatch`, o fluxo de trabalho também recebe as entradas no contexto `github.event.inputs`, em que todos os valores de entrada são cadeias de caracteres. No contexto `boolean`, as entradas `inputs` são booleanas, e todos os outros tipos declarados, incluindo `number`, são cadeias de caracteres. O tipo `choice` é resolvido para uma cadeia de caracteres e é uma única opção selecionável.
+    * O número máximo de propriedades de nível superior para `inputs` é 25 .
     * O conteúdo máximo para `inputs` é de 65.535 caracteres.
 
 Esse exemplo define entradas chamadas `logLevel`, `tags` e `environment`. Você passa os valores destas entradas para o fluxo de trabalho quando o executa. Em seguida, esse fluxo de trabalho imprime os valores no log usando as propriedades do contexto `inputs.logLevel`, `inputs.tags` e `inputs.environment`.

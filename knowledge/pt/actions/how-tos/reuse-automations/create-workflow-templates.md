@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/reuse-automations/create-workflow-templates
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: How tos / Reuse automations
 ---
 
@@ -18,7 +18,9 @@ _Saiba como você pode criar modelos de fluxo de trabalho para ajudar as pessoas
 
 Esse procedimento demonstra como criar um modelo de fluxo de trabalho e um arquivo de metadados. O arquivo de metadados descreve como os modelos de fluxo de trabalho serão apresentados aos usuários quando eles criarem um novo fluxo de trabalho.
 
-1. Se ainda não existir, crie um novo nomeado `.github` em sua organização.
+Os modelos de fluxo de trabalho são armazenados no repositório da `.github` sua organização. Para obter mais informações sobre esse repositório e seus outros usos, consulte [Sobre diretórios e repositórios do .github](https://docs.github.com/pt/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-dot-github-directories-and-repositories).
+
+1. Se ainda não existir, crie um novo   chamado `.github` em sua organização.
 
 2. Crie um diretório com o nome `workflow-templates`.
 

@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/tutorials/migrate-to-github-actions/automated-migrations/circleci-migration
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: Tutorials / Migrate to github actions / Automated migrations
 ---
 

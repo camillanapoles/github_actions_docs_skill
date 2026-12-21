@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: How tos / Write workflows / Choose when workflows run
 ---
 
@@ -441,8 +441,8 @@ Esse gatilho só recebe eventos quando o arquivo de fluxo de trabalho está na r
 O fluxo de trabalho disparado recebe os dados de entrada no contexto `inputs`. Para obter mais informações, confira [Contextos](../../../reference/workflows-and-actions/contexts.md#inputs-context).
 
 !!! note
-    * O fluxo de trabalho também receberá as entradas no contexto de `github.event.inputs`. As informações no contexto `inputs` e no contexto `github.event.inputs` são idênticas, exceto que o contexto `inputs` preserva valores boolianos como boolianos em vez de convertê-los em cadeias de caracteres. O tipo `choice` é resolvido para uma cadeia de caracteres e é uma única opção selecionável.
-    * O número máximo de propriedades de nível superior é `inputs` 25 .
+    * Para `workflow_dispatch`, o fluxo de trabalho também recebe as entradas no contexto `github.event.inputs`, em que todos os valores de entrada são cadeias de caracteres. No contexto `boolean`, as entradas `inputs` são booleanas, e todos os outros tipos declarados, incluindo `number`, são cadeias de caracteres. O tipo `choice` é resolvido para uma cadeia de caracteres e é uma única opção selecionável.
+    * O número máximo de propriedades de nível superior para `inputs` é 25 .
     * O conteúdo máximo para `inputs` é de 65.535 caracteres.
 
 ```yaml

@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/administer/control-workflow-execution
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: How tos / Administer
 ---
 
@@ -16,11 +16,7 @@ _Controle quem pode disparar fluxos de trabalho GitHub Actions e quais eventos p
 
 Com as proteções de execução de fluxo de trabalho, você pode definir uma lista de permissões que controla quem pode disparar GitHub Actions fluxos de trabalho e quais eventos têm permissão para executá-los. Para obter mais informações, consulte [Sobre as políticas do Actions](../../concepts/about-actions-policies.md).
 
-<!-- expires 2026-12-02 -->
-
-> [!NOTE] GitHub adicionou uma política padrão que bloqueará o `pull_request_target` evento em repositórios públicos. Essa política será aplicada em 2 de dezembro de 2026. Consulte [Uso seguro de pull_request_target](../../reference/security/securely-using-pull_request_target.md#default-policy-for-pull_request_target).
-
-<!-- end expires 2026-12-02 -->
+> [!NOTE] Por padrão, GitHub bloqueia o `pull_request_target` evento em repositórios públicos. Consulte [Uso seguro de pull_request_target](../../reference/security/securely-using-pull_request_target.md#default-policy-for-pull_request_target).
 
 ## Preparando-se para adicionar proteções
 

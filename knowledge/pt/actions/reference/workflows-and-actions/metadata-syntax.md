@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/reference/workflows-and-actions/metadata-syntax
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: Reference / Workflows and actions
 ---
 
@@ -110,7 +110,7 @@ outputs:
 
 ## `outputs` para ações compostas
 
-**Opcional**`outputs` usa os mesmos parâmetros que `outputs.<output_id>` e `outputs.<output_id>.description` (confira [`outputs` para ações de contêiner do Docker e de JavaScript](#outputs-for-docker-container-and-javascript-actions)), mas também inclui o token `value`.
+**Opcional** `outputs` usa os mesmos parâmetros que `outputs.<output_id>` e `outputs.<output_id>.description` (consulte [`outputs` para ações de contêiner do Docker e JavaScript](#outputs-for-docker-container-and-javascript-actions)), mas também inclui o token `value`.
 
 As saídas podem ter no máximo 1 MB por trabalho. O total de todas as saídas em uma execução de fluxo de trabalho pode ter no máximo 50 MB. O tamanho é aproximado com base na codificação UTF-16.
 
@@ -155,7 +155,6 @@ runs:
 
 **Obrigatório** O runtime usado para executar o código especificado em [`main`](#runsmain).
 
-* Use `node20` para Node.js v20.
 * Usar `node24` para Node.js v24.
 
 ### `runs.main`

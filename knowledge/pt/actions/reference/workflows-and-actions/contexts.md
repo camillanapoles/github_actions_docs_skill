@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/reference/workflows-and-actions/contexts
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: Reference / Workflows and actions
 ---
 
@@ -869,11 +869,11 @@ As propriedades no contexto `inputs` são definidas no arquivo de fluxo de traba
 | --- | --- | --- |
 | `inputs` | `object` | Esse contexto só está disponível em um [fluxo de trabalho reutilizável](../../how-tos/reuse-automations/reuse-workflows.md) ou em um fluxo de trabalho acionado pelo [`workflow_dispatch` evento](events-that-trigger-workflows.md#workflow_dispatch). Você pode acessar este contexto a partir de qualquer trabalho ou etapa em um fluxo de trabalho. Este objeto contém as propriedades listadas abaixo. |
 | `inputs.<name>` |  |  |
-| `string` ou `number` ou `boolean` ou `choice` | Cada valor de entrada é passado de um fluxo de trabalho externo. |  |
+| `string` ou `number` ou `boolean` | Cada valor de entrada passado de um fluxo de trabalho chamador ou fornecido ao acionar manualmente um fluxo de trabalho. Para `workflow_call`, os valores podem ser cadeias de caracteres, números ou booleanos. Para `workflow_dispatch`, os valores são cadeias de caracteres ou booleanos. As entradas declaradas como `number` para `workflow_dispatch` são cadeias de caracteres neste contexto. |  |
 
 ### Exemplo de conteúdo do contexto `inputs`
 
-O conteúdo de exemplo a seguir do contexto `inputs` é de um fluxo de trabalho que definiu as entradas `build_id`, `deploy_target` e `perform_deploy`.
+O conteúdo de exemplo a seguir do contexto `inputs` é de um fluxo de trabalho reutilizável que definiu as entradas `perform_deploy`, `build_id` e `deploy_target`.
 
 ```json
 {

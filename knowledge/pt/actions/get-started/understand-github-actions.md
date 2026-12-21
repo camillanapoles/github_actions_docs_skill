@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/get-started/understand-github-actions
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: Get started
 ---
 

@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/reference/workflows-and-actions/dockerfile-support
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: Reference / Workflows and actions
 ---
 

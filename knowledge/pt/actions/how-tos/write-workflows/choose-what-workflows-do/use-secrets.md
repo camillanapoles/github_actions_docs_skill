@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets
-captured: '2026-12-14'
+captured: '2026-12-21'
 section: How tos / Write workflows / Choose what workflows do
 ---
 
@@ -22,7 +22,7 @@ Para criar segredos ou variáveis para um repositório da organização no GitHu
 2. No nome do repositório, clique em **(gear) Settings**. Caso não consiga ver a guia "Configurações", selecione o menu suspenso **(More)** , clique em **Configurações**.
 
    ![Captura de tela de um cabeçalho de repositório que mostra as guias. A guia "Configurações" é realçada por um contorno laranja-escuro.](https://docs.github.com/assets/images/help/repository/repo-actions-settings.png)
-3. Na seção "Security" da barra lateral, selecione **(key-asterisk) Secrets and variables** e clique em **Actions**.
+3. Na seção "Segurança e qualidade" da barra lateral, selecione **(key-asterisk) Segredos e variáveis**, depois clique em **Ações**.
 4. Clique na guia **Segredos**.
 
 ![Captura de tela da página "Segredos e variáveis das ações". A guia "Segredos" está delimitada em laranja escuro.](https://docs.github.com/assets/images/help/repository/actions-secrets-tab.png)
@@ -90,7 +90,7 @@ Os proprietários "Gerenciar variáveis de ações da organização" ou "Gerenci
 
    ![Captura de tela das guias no perfil de uma organização. A guia "Configurações" está contornada em laranja escuro.](https://docs.github.com/assets/images/help/discussions/org-settings-global-nav-update.png)
 
-3. Na seção "Security" da barra lateral, selecione **(key-asterisk) Secrets and variables** e clique em **Actions**.
+3. Na seção "Segurança e qualidade" da barra lateral, selecione **(key-asterisk) Segredos e variáveis**, depois clique em **Ações**.
 
 4. Clique na guia **Segredos**.
 
@@ -145,7 +145,7 @@ Você pode verificar quais políticas de acesso são aplicadas a um segredo na s
 2. No nome da organização, clique em **(gear) Settings**. Caso não consiga ver a guia "Configurações", selecione o menu suspenso **(More)** , clique em **Configurações**.
 
    ![Captura de tela das guias no perfil de uma organização. A guia "Configurações" está contornada em laranja escuro.](https://docs.github.com/assets/images/help/discussions/org-settings-global-nav-update.png)
-3. Na seção "Security" da barra lateral, selecione **(key-asterisk) Secrets and variables** e clique em **Actions**.
+3. Na seção "Segurança e qualidade" da barra lateral, selecione **(key-asterisk) Segredos e variáveis**, depois clique em **Ações**.
 4. A lista de segredos inclui quaisquer permissões e políticas configuradas. Para obter mais detalhes sobre as permissões configuradas para cada segredo, clique em **Atualizar**.
 
 ## Usar segredos em um fluxo de trabalho
