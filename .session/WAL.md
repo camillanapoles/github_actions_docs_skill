@@ -842,3 +842,4 @@ Nunca editar/apagar entrada — correção é entrada nova.
 | 2026-12-25T13:46:10+00:00 | AUDIT | CONTINUE | gestor único audita escopo global (spec) e pendências | audit(): registry + DEBT.md + gates medidos + sweep G5 | 17 débitos abertos (5 bloqueantes); gates vermelhos {'site': 2, 'release': 2} | - |
 | 2026-12-25T13:46:10+00:00 | EMIT-PREP ralf-51794542492@e279c60320d6 | FIX | emissão autorizada para gate site | emit_guard (E2) | chave=ralf-51794542492@e279c60320d6 | e279c60320d6 |
 | 2026-12-25T13:46:10+00:00 | CI run 51794542492 (guardian) | FIX | execução do gate 'guardian' no CI | pipeline gate-driven + testes determinísticos | status 2 · 5/7 gates aprovados | e279c60320d6 |
+| 2026-12-25T18:49:07+00:00 | CI run 51831679586 (pipeline) | FIX | execução do gate 'pipeline' no CI | pipeline gate-driven + testes determinísticos | status 1 · 2/7 gates aprovados | 91a0a7b5a753 |
