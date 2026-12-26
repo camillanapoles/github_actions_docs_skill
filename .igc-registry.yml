@@ -7,7 +7,7 @@ linhagens:
   github-actions-docs-skill:
     branch: main
     base_sha: 0ddafab815385d69ea8f70d93c3479daa7f50175
-    checkpoint_ref: 9a0a8178ee2e22a4d7ffe1f75c7df058ecc9571e
+    checkpoint_ref: fe635628fda58b4a064f7b2b4006d9f56f3ff369
     ativa: true
     modo: continuidade
     estado_fsm: EXEC
