@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/manage-runners/larger-runners/use-larger-runners
-captured: '2026-12-21'
+captured: '2026-12-28'
 section: How tos / Manage runners / Larger runners
 ---
 

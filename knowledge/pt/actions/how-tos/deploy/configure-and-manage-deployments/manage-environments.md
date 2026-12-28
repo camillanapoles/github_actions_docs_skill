@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments
-captured: '2026-12-21'
+captured: '2026-12-28'
 section: How tos / Deploy / Configure and manage deployments
 ---
 

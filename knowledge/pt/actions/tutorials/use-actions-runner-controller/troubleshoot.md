@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/tutorials/use-actions-runner-controller/troubleshoot
-captured: '2026-12-21'
+captured: '2026-12-28'
 section: Tutorials / Use actions runner controller
 ---
 

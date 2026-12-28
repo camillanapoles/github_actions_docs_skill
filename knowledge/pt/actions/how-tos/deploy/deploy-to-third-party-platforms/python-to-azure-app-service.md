@@ -6,7 +6,7 @@ documentType: article
 lang: pt-BR
 plan: free-pro-team@latest
 source: https://docs.github.com/pt/actions/how-tos/deploy/deploy-to-third-party-platforms/python-to-azure-app-service
-captured: '2026-12-21'
+captured: '2026-12-28'
 section: How tos / Deploy / Deploy to third party platforms
 ---
 

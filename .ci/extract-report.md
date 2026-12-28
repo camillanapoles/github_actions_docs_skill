@@ -2,7 +2,7 @@
 
 - **Fonte:** `api`  
 - **Idioma:** `pt`  
-- **Executado em:** 2026-12-21T11:49:21+00:00  
+- **Executado em:** 2026-12-28T13:06:30+00:00  
 - **Páginas OK:** 253  
 - **Falhas:** 0  
 - **Com avisos:** 22  
